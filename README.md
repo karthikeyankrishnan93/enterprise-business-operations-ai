@@ -47,36 +47,30 @@ The platform uses an AI agent to understand business requests, select appropriat
 **Testing**
 - Pytest
 
-### 4. Project Architecture
+## 4. Project Structure
 
 ```text
 enterprises_business_operations_ai/
 │
 ├── app/
-│   ├── agent.py
-│   ├── api.py
-│   ├── approval.py
-│   ├── audit.py
-│   ├── config.py
-│   ├── cost_control.py
-│   ├── database.py
-│   ├── guardrails.py
-│   ├── memory.py
-│   ├── risk_classifier.py
-│   ├── schemas.py
-│   └── tool_registry.py
 │
 ├── tools/
 │   ├── calculator_tool.py
 │   ├── crm_tool.py
 │   ├── email_tool.py
-│   └── knowledge_tool.py
+│   ├── knowledge_tool.py
 │   └── sales_tool.py
 │
 ├── data/
 │   ├── documents/
+│   │   └── company_policy.txt
 │   ├── sample_data/
+│   │   └── sales_data.csv
 │   └── enterpriseops.db
+│
+├── documentation/
+│   ├── EnterpriseOps_AI_Project_Presentation.pptx
+│   └── EnterpriseOps_AI_Project_Report.pdf
 │
 ├── tests/
 │   ├── test_agent.py
@@ -93,8 +87,17 @@ enterprises_business_operations_ai/
 │
 ├── logs/
 ├── outputs/
+│
 ├── screenshots/
+│   ├── 01_dashboard.jpg
+│   ├── 02_sales_query.jpg
+│   ├── 03_agent_execution.jpg
+│   ├── 04_approval_audit_trail.jpg
+│   ├── 05_audit_trail.jpg
+│   └── 06_guardrails.jpg
+│
 ├── main.py
+├── verify_database.py
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
